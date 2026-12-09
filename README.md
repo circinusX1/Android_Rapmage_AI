@@ -33,4 +33,6 @@
 P.S.
 Thx to grok, gemini, claude and copilot
 
-[buy me a ☕](https://www.paypal.com/paypalme/ghitara106)
+### Thx.
+   * [buy me a ☕](https://www.paypal.com/paypalme/ghitara106)
+   * [buy me a ☕](https://www.paypal.com/ncp/payment/UY6RJK9AQ6HVC)
