@@ -1,0 +1,4 @@
+build*
+*.o
+ghitara_cam_server
+
