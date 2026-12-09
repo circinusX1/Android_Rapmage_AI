@@ -30,6 +30,9 @@
 <img width="433" height="783" alt="image" src="https://github.com/user-attachments/assets/30f405fe-df60-48d9-a0f6-a02e8f5a2956" />
 
 
+### Install prebuild from 
+#### [pre releases](https://github.com/circinusX1/Android_Rapmage_AI/releases)
+
 
 P.S.
 Thx to grok, gemini, claude and copilot
