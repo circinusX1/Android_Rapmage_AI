@@ -13,7 +13,8 @@
    * Local and network phine call and messager. 
       * when using the network server, out ther server will manage calls peers
    * If the serve ris down tou have a refresh button to detect local other apps.
-   * Does not run in background yey
+   * Does not run in background 
+   * server password is "password",. Change that with command line params.
 
    
 <img width="431" height="788" alt="image" src="https://github.com/user-attachments/assets/8ac05209-e1ae-497b-8cce-81844e47fb45" />
