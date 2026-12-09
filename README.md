@@ -1,6 +1,6 @@
 ## Android Cam:
 
-   * Suveilance camera with motion detection, motion rectangle,  cloud server (optional) and local web view.
+   * Surveilance camera with motion detection, motion rectangle,  cloud server (optional) and local web view.
       * Will run in background utill stopped.
 
 <img width="431" height="788" alt="image" src="https://github.com/user-attachments/assets/56660556-8740-47d4-b674-34c1acc5a520" />
