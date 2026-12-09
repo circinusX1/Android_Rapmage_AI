@@ -689,7 +689,7 @@ int main(int argc, char* argv[]) {
     install_signal_handlers();
 
     unsigned short tcp_port = 8084;
-    std::string password = "marius_1";
+    std::string password = "password";
 
     for (int i = 1; i < argc; ++i) {
         std::string arg = argv[i];
