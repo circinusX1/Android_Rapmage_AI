@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,18
+            A36,36 0 1,1 53.9,18
+            Z"
+        android:strokeWidth="6"
+        android:strokeColor="#4CAF50" />
+
+    <!-- Inner circle background -->
+    <path
+        android:fillColor="#1B5E20"
+        android:pathData="M54,28
+            A26,26 0 1,1 53.9,28
+            Z" />
+
+    <!-- Clock hands - minute hand pointing up-right -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,54 L54,34 L57,34 L57,54 Z" />
+
+    <!-- Second hand / accent -->
+    <path
+        android:fillColor="#81C784"
+        android:pathData="M54,54 L68,42 L70,44 L56,56 Z" />
+
+    <!-- Center dot -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,50
+            A4,4 0 1,1 53.9,50
+            Z" />
+
+    <!-- Top button of stopwatch -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M48,18 L60,18 L60,24 L48,24 Z" />
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M51,12 L57,12 L57,18 L51,18 Z" />
+</vector>
